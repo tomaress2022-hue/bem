@@ -1,0 +1,51 @@
+.pricing{
+  background:#0d0d0d;
+}
+
+.pricing__title{
+  text-align:center;
+  font-size:4rem;
+  font-family:'Bebas Neue', sans-serif;
+  margin-bottom:60px;
+}
+
+.pricing__grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.pricing-card{
+  background:#151515;
+  padding:45px 35px;
+  border-radius:25px;
+  text-align:center;
+}
+
+.pricing-card--recommended{
+  border:2px solid #ff2b2b;
+  transform:scale(1.05);
+}
+
+.pricing-card__price{
+  color:#ff2b2b;
+  font-size:3rem;
+  margin:25px 0;
+}
+
+.pricing-card__features{
+  list-style:none;
+  margin-bottom:35px;
+}
+
+.pricing-card__item{
+  margin:15px 0;
+  color:#b5b5b5;
+}
+
+.pricing-card__button{
+  padding:15px 35px;
+  border-radius:50px;
+  background:#ff2b2b;
+  color:#fff;
+}

@@ -1,0 +1,29 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#050505;
+  color:#fff;
+  font-family:'Poppins', sans-serif;
+  overflow-x:hidden;
+}
+
+section{
+  padding:100px 10%;
+}
+
+a{
+  text-decoration:none;
+}
+
+button{
+  border:none;
+  cursor:pointer;
+}

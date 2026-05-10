@@ -1,0 +1,44 @@
+.contact__title{
+  text-align:center;
+  font-size:4rem;
+  font-family:'Bebas Neue', sans-serif;
+  margin-bottom:60px;
+}
+
+.contact__form{
+  max-width:700px;
+  margin:auto;
+
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.contact__input,
+.contact__textarea{
+  width:100%;
+  padding:18px;
+  border:none;
+  outline:none;
+  border-radius:18px;
+
+  background:#151515;
+  color:#fff;
+}
+
+.contact__textarea{
+  resize:none;
+  height:180px;
+}
+
+.contact__input:required:invalid{
+  border:1px solid #ff2b2b;
+}
+
+.contact__button{
+  padding:18px;
+  border-radius:50px;
+
+  background:#ff2b2b;
+  color:#fff;
+}

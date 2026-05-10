@@ -1,0 +1,40 @@
+.testimonials__title{
+  text-align:center;
+  font-size:4rem;
+  font-family:'Bebas Neue', sans-serif;
+  margin-bottom:60px;
+}
+
+.testimonials__grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+.testimonial-card{
+  background:#151515;
+  padding:35px;
+  border-radius:25px;
+}
+
+.testimonial-card--dark{
+  border:2px solid #ff2b2b;
+}
+
+.testimonial-card__avatar{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:20px;
+}
+
+.testimonial-card__role{
+  color:#ff2b2b;
+}
+
+.testimonial-card__text{
+  color:#b5b5b5;
+  margin-top:20px;
+  line-height:1.8;
+}

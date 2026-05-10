@@ -1,0 +1,50 @@
+.hero{
+  min-height:100vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.85)),
+  url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  align-items:center;
+}
+
+.hero__content{
+  max-width:700px;
+}
+
+.hero__subtitle-top{
+  color:#ff2b2b;
+  letter-spacing:4px;
+  margin-bottom:20px;
+}
+
+.hero__title{
+  font-size:7rem;
+  line-height:.9;
+  font-family:'Bebas Neue', sans-serif;
+  margin-bottom:25px;
+}
+
+.hero__description{
+  color:#b5b5b5;
+  line-height:1.8;
+  margin-bottom:40px;
+}
+
+.hero__button{
+  display:inline-block;
+  padding:18px 45px;
+  border-radius:50px;
+  background:#ff2b2b;
+  color:#fff;
+
+  transition:.3s;
+}
+
+.hero__button:hover{
+  box-shadow:0 0 25px rgba(255,43,43,.7);
+}
